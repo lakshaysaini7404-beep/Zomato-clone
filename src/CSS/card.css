@@ -1,0 +1,319 @@
+.product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 18px;
+}
+
+.product-card .card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+
+  overflow: hidden;
+
+  line-height: 1.4;
+}
+
+.card-description {
+  overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+
+  overflow: hidden;
+
+  /* Standard property for newer browsers */
+  line-clamp: 3;
+}
+
+/* ========================= */
+/* Responsive 5-column layout */
+/* ========================= */
+
+.five-col {
+  display: flex;
+}
+
+/* Large Desktop - 5 Cards */
+@media (min-width: 1200px) {
+  .five-col {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+/* Laptop - 4 Cards */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .five-col {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+/* Tablet - 3 Cards */
+@media (min-width: 768px) and (max-width: 991px) {
+  .five-col {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+  }
+}
+
+/* Small Tablet - 2 Cards */
+@media (min-width: 576px) and (max-width: 767px) {
+  .five-col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/* Mobile - 1 Card */
+@media (max-width: 575px) {
+  .five-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+
+
+/* .product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 18px;
+}
+
+.product-card .card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+
+  line-height: 1.4;
+  height: calc(1.4em * 2);
+}
+
+.card-description {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  height: calc(1.6em * 3);
+  margin-bottom: 0;
+} */
+ /* .product-image {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Large screens: 5 cards per row */
+/* @media (min-width: 992px) {
+  .five-col {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+/* 
+@media (min-width: 768px) and (max-width: 991px) {
+  .five-col {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+  }
+}
+@media (min-width: 576px) and (max-width: 767px) {
+  .five-col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+@media (max-width: 575px) {
+  .five-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+ */
+
+/* .product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.product-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-card .card-body {
+  padding: 18px;
+}
+
+.product-card .card-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+}
+.card-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5;
+  min-height: calc(1.5em * 3);
+}
+.product-card .card-text {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+} */
+
+/* .custom-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  cursor: pointer;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
+}
+
+.custom-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/react.svg") center center no-repeat;
+  background-size: 140px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  z-index: 0;
+}
+
+.custom-card:hover::before {
+  opacity: 0.12; /* Adjust between 0.05 and 0.2 */
+/* }
+
+.custom-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  background-color: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.45);
+}
+
+.custom-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+.custom-card:hover .card-title,
+.custom-card:hover .card-text {
+  color: white;
+} */
+ /* .custom-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #dee2e6;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  background-color: #e7f1ff;
+  border-color: #0d6efd;
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.35);
+} */ 
